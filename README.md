@@ -1,7 +1,6 @@
 ![Duoc UC](https://www.duoc.cl/wp-content/uploads/2022/09/logo-0.png)
 
-# 🧠 Evaluación Sumativa Experiencia 2 – Programación Orientada a Objetos
-
+# 🧠 Actividad Formativa Semana 6 – Jerarquías de Clases con Herencia Simple
 ## 👤 Autor del proyecto
 - **Nombre completo:** Catalina García Santana
 - **Sección:** PRY220
@@ -11,28 +10,34 @@
 ---
 
 ## 📘 Descripción general del sistema
-Este proyecto corresponde a la Evaluación Sumativa de la Experiencia 2 (Semana 5) de la asignatura *Programación Orientada a Objetos*. Se trata de un sistema desarrollado en Java para la empresa **Llanquihue Tour**, cuyo objetivo es automatizar la gestión y consulta de recorridos turísticos en la Región de Los Lagos.
+Este proyecto corresponde a la Actividad Formativa de la Semana 6 (Experiencia 3) de la asignatura *Desarrollo Orientado a Objetos I* [4].
 
-El sistema procesa dinámicamente registros cargados desde un archivo plano (`guia.txt`) delimitado por punto y coma `;` mediante `BufferedReader`, almacena los datos en colecciones dinámicas (`ArrayList`) y permite realizar búsquedas y filtrados por tipo de tour a través de la consola.
+En esta etapa se amplía la solución desarrollada para la agencia **Llanquihue Tour**, estructurando una **jerarquía de clases basada en herencia simple** para modelar y gestionar diferentes categorías de servicios turísticos de manera modular y extensible [1, 4]:
+
+* **Rutas gastronómicas**
+* **Paseos lacustres**
+* **Excursiones culturales**
+
+El sistema reutiliza atributos comunes como nombre y duración, e incorpora atributos especializados en cada subclase, permitiendo desplegar la información completa por consola a través de la clase ejecutable.
 
 ---
 
 ## ⚙️ Conceptos Clave de POO Aplicados
-* **Arquitectura Modular por Paquetes:** Separación clara de responsabilidades en paquetes `app`, `model`, `service`, `util` y `resources`.
-* **Composición entre Clases:** La clase `Tour` contiene una instancia privada de la clase `Guia` (`private Guia guia;`), modelando una relación de composición directa entre las entidades.
-* **Encapsulamiento:** Atributos privados con sus respectivos constructores, métodos getters, setters y sobrescritura del método `toString()`.
-* **Manejo de Excepciones:** Control de lectura de archivos y parseo numérico con bloques `try-catch` (`IOException`, `NumberFormatException`).
-* **Colecciones Dinámicas:** Gestión de datos en memoria utilizando la estructura `ArrayList`.
+
+* **Herencia Simple (`extends` / `super`):** Creación de la superclase base `ServicioTuristico` y sus subclases especializadas `RutaGastronomica`, `PaseoLacustre` y `ExcursionCultural` [2, 5].
+* **Sobrescritura de Métodos (`@Override`):** Uso de `super.toString()` en las subclases para extender la salida de los atributos heredados (`nombre` y `duracionHoras`) incorporando los atributos específicos [2, 5].
+* **Encapsulamiento:** Definición de atributos privados, constructores parametrizados y métodos de acceso *getters* y *setters* [2].
+* **Arquitectura Modular por Responsabilidad:** Organización del código en los paquetes `model`, `data` y `ui` siguiendo buenas prácticas de diseño orientado a objetos [2].
+
 ---
+
 ## 🗂️ Estructura general del proyecto
 
 ```plaintext
 📁 src/
-├── app/         # Clase principal ejecutable del sistema (Main.java)
-├── model/       # Clases de dominio del sistema (Tour.java, Guia.java)
-├── service/     # Lógica de negocio, gestión de ArrayList y filtros (ServicioTour.java)
-├── util/        # Utilidades de lectura de archivos planos con BufferedReader (LectorArchivos.java)
-└── resources/   # Archivos planos de datos delimitados por punto y coma (guia.txt)
+├── model/ # Jerarquía de clases (ServicioTuristico, RutaGastronomica, PaseoLacustre, ExcursionCultural)
+├── data/  # Creación e impresión de instancias de prueba (GestorServicios.java)
+└── ui/    # Clase principal ejecutable del sistema (Main.java)
 ```
 ## 💻 Requisitos y Ejecución
 - **Lenguaje:** Java (JDK 17 o superior)
@@ -42,7 +47,5 @@ El sistema procesa dinámicamente registros cargados desde un archivo plano (`gu
 ### Pasos para ejecutar:
 1. **Clonar o descargar el repositorio:**
 ```bash
-git clone <https://github.com/catagarciag-code/CatalinaGarcia_LlanquihueTourApp_S5.git>
+git clone https://github.com/catagarciag-code/CatalinaGarcia_LlanquihueTourApp_S5
 ```
-# 📹 Video Explicativo
-Enlace al video: [https://drive.google.com/file/d/1-1FxHuNmZYQoiDPpUgQkr9Q3CAw9CjU1/view?usp=sharing]
