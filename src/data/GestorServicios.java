@@ -20,7 +20,7 @@ public class GestorServicios {
         
         // RUTAS GASTRONÓMICAS
         RutaGastronomica ruta1 = new RutaGastronomica("Ruta Gastronomica Llanquihue", 4.0, 5);
-        RutaGastronomica ruta2 = new RutaGastronomica("Ruta Tradicional de Tradiciones Llanquihue", 3.5, 4);
+        RutaGastronomica ruta2 = new RutaGastronomica("Ruta Tradicional Frutillar, Llanquihue y Puerto Octay", 3.5, 4);
 
         // PASEOS LACUSTRES
         PaseoLacustre paseo1 = new PaseoLacustre("Navegacion Todos los Santos", 3.0, "Catamarán");
