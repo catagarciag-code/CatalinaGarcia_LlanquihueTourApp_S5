@@ -10,9 +10,10 @@
 ---
 
 ## 📘 Descripción general del sistema
-Este proyecto corresponde a la Actividad Formativa de la Semana 6 (Experiencia 3) de la asignatura *Desarrollo Orientado a Objetos I* [4].
+Este proyecto corresponde a la Actividad Formativa de la Semana 6 (Experiencia 3) de la asignatura *Desarrollo Orientado a Objetos I*.
+Actualización de LLanquihueTouApp.
 
-En esta etapa se amplía la solución desarrollada para la agencia **Llanquihue Tour**, estructurando una **jerarquía de clases basada en herencia simple** para modelar y gestionar diferentes categorías de servicios turísticos de manera modular y extensible [1, 4]:
+En esta etapa se amplía la solución desarrollada para la agencia **Llanquihue Tour**, estructurando una **jerarquía de clases basada en herencia simple** para modelar y gestionar diferentes categorías de servicios turísticos de manera modular y extensible:
 
 * **Rutas gastronómicas**
 * **Paseos lacustres**
