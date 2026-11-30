@@ -40,6 +40,7 @@ public class ServicioTuristico {
     }
 
     //toString
+    @Override
     public String toString() {
         return "Servicio Turistico: " + nombre + " | Duración: " + duracionHoras + " HRS";
     }
