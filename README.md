@@ -24,10 +24,10 @@ El sistema reutiliza atributos comunes como nombre y duración, e incorpora atri
 
 ## ⚙️ Conceptos Clave de POO Aplicados
 
-* **Herencia Simple (`extends` / `super`):** Creación de la superclase base `ServicioTuristico` y sus subclases especializadas `RutaGastronomica`, `PaseoLacustre` y `ExcursionCultural` [2, 5].
-* **Sobrescritura de Métodos (`@Override`):** Uso de `super.toString()` en las subclases para extender la salida de los atributos heredados (`nombre` y `duracionHoras`) incorporando los atributos específicos [2, 5].
-* **Encapsulamiento:** Definición de atributos privados, constructores parametrizados y métodos de acceso *getters* y *setters* [2].
-* **Arquitectura Modular por Responsabilidad:** Organización del código en los paquetes `model`, `data` y `ui` siguiendo buenas prácticas de diseño orientado a objetos [2].
+* **Herencia Simple (`extends` / `super`):** Creación de la superclase base `ServicioTuristico` y sus subclases especializadas `RutaGastronomica`, `PaseoLacustre` y `ExcursionCultural`.
+* **Sobrescritura de Métodos (`@Override`):** Uso de `super.toString()` en las subclases para extender la salida de los atributos heredados (`nombre` y `duracionHoras`) incorporando los atributos específicos.
+* **Encapsulamiento:** Definición de atributos privados, constructores parametrizados y métodos de acceso *getters* y *setters*.
+* **Arquitectura Modular por Responsabilidad:** Organización del código en los paquetes `model`, `data` y `ui` siguiendo buenas prácticas de diseño orientado a objetos.
 
 ---
 
