@@ -32,8 +32,8 @@ El sistema permite almacenar instancias de las distintas subclases en una sola l
 ```plaintext
 📁 src/
 ├── model/ Jerarquía de clases (ServicioTuristico, RutaGastronomica, PaseoLacustre, ExcursionCultural)
-├── data/ Colección polimórfica List<ServicioTuristico> y lógica de gestión (GestorServicios.java)
-└── ui/  Clase principal ejecutable del sistema (Main.java)
+├── data/  Colección polimórfica List<ServicioTuristico> y lógica de gestión (GestorServicios.java)
+└── ui/    Clase principal ejecutable del sistema (Main.java)
 ```
 
 ## 💻 Requisitos y Ejecución
