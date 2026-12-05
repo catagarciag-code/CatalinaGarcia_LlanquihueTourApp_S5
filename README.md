@@ -44,5 +44,5 @@ El sistema permite almacenar instancias de las distintas subclases en una sola l
 ### Pasos para ejecutar:
 1. **Clonar o descargar el repositorio:**
 ```bash
-git clone https://github.com/catagarciag-code/CatalinaGarcia_LlanquihueTourApp_S5
+git clone https://github.com/catagarciag-code/CatalinaGarcia_LlanquihueTourApp_S5.git
 ```
