@@ -1,6 +1,6 @@
 ![Duoc UC](https://www.duoc.cl/wp-content/uploads/2022/09/logo-0.png)
 
-# 🧠 Actividad Formativa Semana 6 – Jerarquías de Clases con Herencia Simple
+# 🧠 Actividad Formativa Semana 7 – Polimorfismo y Colecciones Genéricas
 ## 👤 Autor del proyecto
 - **Nombre completo:** Catalina García Santana
 - **Sección:** PRY220
@@ -10,25 +10,20 @@
 ---
 
 ## 📘 Descripción general del sistema
-Este proyecto corresponde a la Actividad Formativa de la Semana 6 (Experiencia 3) de la asignatura "Desarrollo Orientado a Objetos I".
-Actualización de LLanquihueTouApp.
+Este proyecto corresponde a la Actividad Formativa de la Semana 7 (Experiencia 3) de la asignatura "Desarrollo Orientado a Objetos I". 
+En esta etapa se evoluciona la aplicación Llanquihue Tour, incorporando polimorfismo dinámico y el uso de colecciones genéricas (`List<ServicioTuristico>`) para gestionar el catálogo de servicios turísticos de manera dinámica y centralizada.
 
-En esta etapa se amplía la solución desarrollada para la agencia **Llanquihue Tour**, estructurando una **jerarquía de clases basada en herencia simple** para modelar y gestionar diferentes categorías de servicios turísticos de manera modular y extensible:
-
-* **Rutas gastronómicas**
-* **Paseos lacustres**
-* **Excursiones culturales**
-
-El sistema reutiliza atributos comunes como nombre y duración, e incorpora atributos especializados en cada subclase, permitiendo desplegar la información completa por consola a través de la clase ejecutable.
+El sistema permite almacenar instancias de las distintas subclases en una sola lista genérica y recorrerla ejecutando el comportamiento especializado de cada servicio a través del método sobrescrito `mostrarInformacion()`.
 
 ---
 
 ## ⚙️ Conceptos Clave de POO Aplicados
 
-* **Herencia Simple (`extends` / `super`):** Creación de la superclase base `ServicioTuristico` y sus subclases especializadas `RutaGastronomica`, `PaseoLacustre` y `ExcursionCultural`.
-* **Sobrescritura de Métodos (`@Override`):** Uso de `super.toString()` en las subclases para extender la salida de los atributos heredados (`nombre` y `duracionHoras`) incorporando los atributos específicos.
-* **Encapsulamiento:** Definición de atributos privados, constructores parametrizados y métodos de acceso *getters* y *setters*.
-* **Arquitectura Modular por Responsabilidad:** Organización del código en los paquetes `model`, `data` y `ui` siguiendo buenas prácticas de diseño orientado a objetos.
+* **Polimorfismo y Sobrescritura de Métodos (`@Override`):** Declaración del método `mostrarInformacion()` en la superclase `ServicioTuristico` y su sobrescritura especializada en cada subclase (`RutaGastronomica`, `PaseoLacustre`, `ExcursionCultural`).
+* **Colecciones Genéricas (`List<T>` / `ArrayList<T>`):** Implementación de una colección de tipo `List<ServicioTuristico>` en `GestorServicios.java` para agrupar y manipular dinámicamente diferentes tipos de servicios.
+* **Recorrido Polimórfico (`for-each`):** Procesamiento del catálogo mediante un bucle `for-each` que invoca `mostrarInformacion()` desde la referencia de la superclase, eliminando la necesidad de verificaciones explícitas de tipo (`instanceof`) o casteos.
+* **Herencia Simple (`extends` / `super`):** Reutilización de la jerarquía de clases base construida en la fase previa.
+* **Arquitectura Modular por Paquetes:** Mantención de la estructura de tres capas (`model`, `data`, `ui`) para garantizar una separación clara de responsabilidades.
 
 ---
 
@@ -36,10 +31,11 @@ El sistema reutiliza atributos comunes como nombre y duración, e incorpora atri
 
 ```plaintext
 📁 src/
-├── model/ # Jerarquía de clases (ServicioTuristico, RutaGastronomica, PaseoLacustre, ExcursionCultural)
-├── data/  # Creación e impresión de instancias de prueba (GestorServicios.java)
-└── ui/    # Clase principal ejecutable del sistema (Main.java)
+├── model/ Jerarquía de clases (ServicioTuristico, RutaGastronomica, PaseoLacustre, ExcursionCultural)
+├── data/ Colección polimórfica List<ServicioTuristico> y lógica de gestión (GestorServicios.java)
+└── ui/  Clase principal ejecutable del sistema (Main.java)
 ```
+
 ## 💻 Requisitos y Ejecución
 - **Lenguaje:** Java (JDK 17 o superior)
 - **IDE Recomendado:** Apache NetBeans / IntelliJ IDEA
